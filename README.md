@@ -40,6 +40,7 @@ Key contributions include:
 - Developed Streamlit-based trace viewer for observability and debugging
 
 - Structured modular components for analysis ingestion, LLM prompt generation, and diff writing
+
 ---
 
 ### [PatchPro CI Test — AI-Powered Code Review Demo](https://github.com/A3copilotprogram/patchpro-demo-repo/tree/demo/patchpro-ci-test)
@@ -63,6 +64,7 @@ Key features include:
 - Modular config via .patchpro.toml, semgrep.yml, and pyproject.toml
 
 - Detailed usage instructions in DEMO_GUIDE.md and JUDGES_DEMO_GUIDE.md for evaluation
+
 ---
 
 ### [Ventilator Prototype — Embedded State Machine Controller](https://github.com/denis-mutuma/ventilator-prototype)
@@ -82,6 +84,7 @@ Key features include:
 - Modular design for easy adaptation to Arduino or other microcontrollers
 
 - Tested on STM32 NUCLEO-F446RE using Arm Mbed tooling
+
 ---
 
 ### [SmartHome — Qt/QML Mobile App for Home Automation](https://github.com/denis-mutuma/SmartHome)
@@ -99,6 +102,7 @@ Key features include:
 - C++ backend integration for scalable device control logic
 
 - CMake-based build system for cross-platform deployment
+
 ---
 
 ### [Proportional Robot Controller — ROS-Based Turtlesim Navigation](https://github.com/denis-mutuma/proportional-robot-controller)
@@ -118,6 +122,7 @@ Key features include:
 - ROS Noetic integration with Catkin workspace and custom launch flow
 
 - Terminal-based input for dynamic destination targeting
+
 ---
 
 ### [Hash Table — Key-Value Store for Embedded Systems](https://github.com/denis-mutuma/hash-table)
@@ -137,6 +142,7 @@ Key features include:
 - Clean API for creation, access, and memory cleanup
 
 - Customizable key/value types for flexible deployment (e.g., uint16_t, uint32_t)
+
 ---
 
 ### [Port Scanner — Network Utility in Go](https://github.com/denis-mutuma/port-scanner)
@@ -156,6 +162,7 @@ Key features include:
 - Simple CLI interface for testing and debugging network configurations
 
 - Minimal dependencies for easy portability and deployment
+
 ---
 
 ### [Nairobi Expressway Payment System — Web3 Toll Collection](https://github.com/denis-mutuma/nairobi-expressway-payment-system)
@@ -175,6 +182,7 @@ Key features include:
 - Shell scripts for build automation and deployment
 
 - Modular Rust architecture with reproducible builds via build.sh and test.sh
+
 ---
 
 ### [Ring Buffer — FIFO Data Structure for Embedded Systems](https://github.com/denis-mutuma/ring-buffer)
